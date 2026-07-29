@@ -1,0 +1,9 @@
+numpy
+pandas
+faker
+scikit-learn
+seaborn
+matplotlib
+streamlit
+xgboost
+shap
